@@ -1,6 +1,6 @@
 # Dataset layout and release status
 
-The data are stored separately from the public code repository. The [AfriqueQwen Safety Hugging Face repository](https://huggingface.co/datasets/afriqueqwen-safety/AfriqueQwen-Safety-Data) is private and contains the frozen SFT train and validation files, the complete 4B and 9B DPO/MPO splits, and their manifests. Invite only intended research collaborators to the organization. Preserve upstream attribution and noncommercial restrictions where applicable.
+The data are stored separately from the public code repository. The [AfriqueQwen Safety Hugging Face repository](https://huggingface.co/datasets/Victor-Akinode/AfriqueQwen-Safety-Data) belongs to Victor's personal account. It is private and contains the frozen SFT train and validation files, the complete 4B and 9B DPO/MPO splits, and their manifests. Only the owner can access it while it remains private. Preserve upstream attribution and noncommercial restrictions where applicable.
 
 ## SFT
 
