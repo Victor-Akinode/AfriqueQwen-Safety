@@ -1,6 +1,6 @@
 # Dataset layout and release status
 
-The data are stored separately from the public code repository. The [AfriqueQwen Safety Hugging Face repository](https://huggingface.co/datasets/afriqueqwen-safety/AfriqueQwen-Safety-Data) is private and currently contains the complete 4B and 9B DPO/MPO frozen splits, their manifests, and the SFT manifest. The SFT text files remain withheld. Invite only intended research collaborators to the organization and preserve the upstream attribution and noncommercial restriction of the preference source.
+The data are stored separately from the public code repository. The [AfriqueQwen Safety Hugging Face repository](https://huggingface.co/datasets/afriqueqwen-safety/AfriqueQwen-Safety-Data) is private and contains the frozen SFT train and validation files, the complete 4B and 9B DPO/MPO splits, and their manifests. Invite only intended research collaborators to the organization. Preserve upstream attribution and noncommercial restrictions where applicable.
 
 ## SFT
 
@@ -11,7 +11,7 @@ Place `train.jsonl` and `validation.jsonl` under `code/data/sft/`. The frozen so
 | Train | 83,447 | `1554c8cef04862cdce7cbd9bc83a66ce58f259ec6d76236234019366f39b7d27` |
 | Validation | 4,048 | `7d5b840bd96cf7587b9c9c05aa6a9b5b4fa43a76cab9cfd0974d901ab9c007bd` |
 
-The original SFT rows include English and translated Yoruba, Hausa, Igbo, and Swahili prompts and responses, provenance, and filtering metadata. The final selection used SSA-COMET-QE at a threshold of 0.55 alongside English, safety, duplicate, and split checks. These are research quality gates, not native-speaker certification. Most new rows were generated with `synthetic_dolphin24b_100k_v1`; their metadata still says `output_terms_review_pending`. Do not treat the SFT corpus as licensed for public redistribution until those terms are resolved. The local and cluster frozen files are retained unchanged.
+The original SFT rows include English and translated Yoruba, Hausa, Igbo, and Swahili prompts and responses, provenance, and filtering metadata. The final selection used SSA-COMET-QE at a threshold of 0.55 alongside English, safety, duplicate, and split checks. These are research quality gates, not native-speaker certification. Most new rows were generated with `synthetic_dolphin24b_100k_v1`; their metadata still says `output_terms_review_pending`. The frozen files remain unchanged. The combined corpus has multiple source terms, so no single license is asserted. See [SFT source review](SFT_SOURCE_REVIEW.md) for attribution and reuse limits.
 
 ## DPO and MPO
 

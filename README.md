@@ -2,7 +2,7 @@
 
 Research code for full supervised fine tuning (SFT), direct preference optimization (DPO), and multilingual reward gap optimization (MPO) on the 4B and 9B AfriqueQwen3.5 50-language Instruct-v1 checkpoints.
 
-This repository contains the training and data-preparation code. It does not contain model weights, cluster credentials, raw outputs, or large datasets. The [private AfriqueQwen Safety dataset repository](https://huggingface.co/datasets/afriqueqwen-safety/AfriqueQwen-Safety-Data) contains the frozen 4B and 9B DPO/MPO splits and the SFT manifest. The SFT text files are withheld while their source terms are reviewed. The dataset is owned by the AfriqueQwen Safety Hugging Face organization, which currently has only Victor as a member. A colleague can be invited to the organization after the intended access is confirmed.
+This repository contains the training and data-preparation code. It does not contain model weights, cluster credentials, raw outputs, or large datasets. The [private AfriqueQwen Safety dataset repository](https://huggingface.co/datasets/afriqueqwen-safety/AfriqueQwen-Safety-Data) contains the frozen SFT train and validation files, the frozen 4B and 9B DPO/MPO splits, and their manifests. The dataset is owned by the AfriqueQwen Safety Hugging Face organization, which currently has only Victor as a member. A colleague can be invited to the organization after the intended access is confirmed. Read the [SFT source review](docs/SFT_SOURCE_REVIEW.md) before reuse.
 
 ## Starting checkpoints and experiment design
 
