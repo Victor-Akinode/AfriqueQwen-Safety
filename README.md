@@ -2,7 +2,7 @@
 
 Research code for full supervised fine tuning (SFT), direct preference optimization (DPO), and multilingual reward gap optimization (MPO) on the 4B and 9B AfriqueQwen3.5 50-language Instruct-v1 checkpoints.
 
-This repository contains the training and data-preparation code. It does not contain model weights, cluster credentials, raw outputs, or large datasets. The accompanying dataset is being prepared as a private Hugging Face dataset repository because its source terms and distribution scope need to be retained.
+This repository contains the training and data-preparation code. It does not contain model weights, cluster credentials, raw outputs, or large datasets. The accompanying dataset is being staged in a private Hugging Face dataset repository because its source terms and distribution scope need to be retained. A private repository owned by a personal Hugging Face account cannot be accessed by another user; transfer it to an organization with suitable permissions before inviting a collaborator.
 
 ## Starting checkpoints and experiment design
 

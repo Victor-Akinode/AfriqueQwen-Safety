@@ -1,6 +1,6 @@
 # Dataset layout and release status
 
-The data are stored separately from the public code repository. The intended Hugging Face dataset repository is private. Access should be limited to the research collaborators and should preserve the upstream attribution and noncommercial restriction of the preference source.
+The data are stored separately from the public code repository. The Hugging Face staging repository is private. A personal private repository is accessible only to its owner. To share with a colleague, transfer it to an organization where the colleague can be invited and preserve the upstream attribution and noncommercial restriction of the preference source.
 
 ## SFT
 
