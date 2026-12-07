@@ -1,6 +1,6 @@
 # Dataset layout and release status
 
-The data are stored separately from the public code repository. The [Hugging Face staging repository](https://huggingface.co/datasets/Victor-Akinode/AfriqueQwen-Safety-Data) is private and currently contains the complete 4B and 9B DPO/MPO frozen splits, their manifests, and the SFT manifest. The SFT text files remain withheld. A personal private repository is accessible only to its owner. To share with a colleague, transfer it to an organization where the colleague can be invited and preserve the upstream attribution and noncommercial restriction of the preference source.
+The data are stored separately from the public code repository. The [AfriqueQwen Safety Hugging Face repository](https://huggingface.co/datasets/afriqueqwen-safety/AfriqueQwen-Safety-Data) is private and currently contains the complete 4B and 9B DPO/MPO frozen splits, their manifests, and the SFT manifest. The SFT text files remain withheld. Invite only intended research collaborators to the organization and preserve the upstream attribution and noncommercial restriction of the preference source.
 
 ## SFT
 
