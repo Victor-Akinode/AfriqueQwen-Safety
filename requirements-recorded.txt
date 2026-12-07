@@ -3,4 +3,9 @@ torch==2.11.0
 transformers==5.8.0
 deepspeed==0.19.7
 vllm==0.25.0
+accelerate==1.11.0
+datasets==4.0.0
+peft==0.18.1
+trl==0.24.0
+matplotlib
 # SFT also used a separately installed LLaMA Factory 0.9.6.dev0 checkout.
