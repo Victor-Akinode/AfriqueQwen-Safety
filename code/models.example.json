@@ -1,0 +1,4 @@
+{
+  "4b_instruct_v1": "/absolute/path/to/McGill-NLP/AfriqueQwen3.5-4B-50Langs-Instruct-v1/0ff0ff64853f73e7065d6f743585309ad87755d3",
+  "9b_instruct_v1": "/absolute/path/to/McGill-NLP/AfriqueQwen3.5-9B-50Langs-Instruct-v1/693f12e444a30971ca53889128d7bade9491ecb3"
+}
