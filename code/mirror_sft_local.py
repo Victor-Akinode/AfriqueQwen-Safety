@@ -35,7 +35,8 @@ def same_files(source: Path, target: Path) -> bool:
     for path in source.rglob("*"):
         if path.is_file():
             other = target / path.relative_to(source)
-            if not other.is_file() or other.stat().st_size != path.stat().st_size:
+            if (not other.is_file() or other.stat().st_size != path.stat().st_size
+                    or sha256(other) != sha256(path)):
                 return False
     return True
 

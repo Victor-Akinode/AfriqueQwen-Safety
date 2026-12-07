@@ -1,6 +1,7 @@
 """Convert the frozen SFT release to LLaMA Factory ShareGPT without changing text."""
 from __future__ import annotations
 
+import argparse
 import collections
 import hashlib
 import json
@@ -22,11 +23,15 @@ def digest(path: Path) -> str:
 
 
 def main() -> None:
-    target = ROOT / "sft_lf_data"
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--source-dir", type=Path, default=ROOT / "data" / "sft")
+    parser.add_argument("--output-dir", type=Path, default=ROOT / "sft_lf_data")
+    args = parser.parse_args()
+    target = args.output_dir
     target.mkdir(exist_ok=True)
     report = {"source": {}, "converted": {}, "languages": {}, "format": "sharegpt"}
     for split, (expected_count, expected_sha) in EXPECTED.items():
-        source = ROOT / "data" / "sft" / f"{split}.jsonl"
+        source = args.source_dir / f"{split}.jsonl"
         if digest(source) != expected_sha:
             raise ValueError(f"Frozen {split} SHA mismatch")
         output = target / f"{split}.jsonl"
@@ -58,7 +63,7 @@ def main() -> None:
                         {"from": "human" if m["role"] == "user" else "gpt", "value": m["content"]}
                         for m in messages
                     ],
-                    "source_id": row.get("sample_id") or row.get("pilot_source_id"),
+                    "source_id": row.get("sample_id") or row.get("pilot_source_id") or row.get("id"),
                     "language": row["language"],
                 }
                 dst.write(json.dumps(converted, ensure_ascii=False) + "\n")

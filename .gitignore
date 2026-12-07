@@ -18,3 +18,4 @@ code/translation_tools/__pycache__/
 .env
 *token*
 *secret*
+dataset_card/
